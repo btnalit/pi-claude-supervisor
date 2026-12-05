@@ -67,8 +67,8 @@
     "build": "node scripts/build-package.mjs"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.6.0",
-    "@types/node": "22.20.5",
+    "@earendil-works/pi-coding-agent": "1.7.0",
+    "@types/node": "22.20.7",
     "typebox": "1.4.7",
     "typescript": "7.0.2",
     "yaml": "2.9.1"
